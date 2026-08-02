@@ -1,0 +1,40 @@
+# Binaries — الملفات التنفيذية الناتجة من go build
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+inventory
+/bin/
+/build/
+
+# Test binary and coverage — ملفات الاختبارات والتغطية
+*.test
+*.out
+coverage.*
+
+# Go workspace file
+go.work
+go.work.sum
+
+# Dependency directory (لو استُخدم vendoring)
+/vendor/
+
+# Environment & secrets — ملفات البيئة والأسرار (مهم جداً!)
+.env
+.env.local
+*.local
+
+# Database files — ملفات قواعد البيانات المحلية
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE & Editor — إعدادات المحررات
+.idea/
+.vscode/
+*.swp
+
+# OS — ملفات النظام
+.DS_Store
+Thumbs.db
